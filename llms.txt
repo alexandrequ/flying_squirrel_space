@@ -1,0 +1,45 @@
+# Flying Squirrel
+
+> Flying Squirrel is an aerospace engineering company focused on hypersonics and thermal protection systems (TPS). It builds software, data systems, computer vision and machine learning tools, and lab automation for hypersonic ground testing (especially arc jet facilities) and for thermal protection material research. Founded by Alexandre Quintart; based in Bourg-St-Pierre, Switzerland; serving clients worldwide.
+
+Flying Squirrel works at the intersection of research and deployment: turning advanced algorithms into production tools, instrumenting labs for automated data capture, and designing material characterization workflows. It has worked with NASA Ames Research Center, Analytical Mechanics Associates (AMA), the von Karman Institute for Fluid Dynamics (VKI), and SpaceX. Its tools have supported thermal protection analysis for NASA's Mars Sample Return, Artemis, and Dragonfly missions, and ESA's Draco destructive re-entry demonstrator. Flying Squirrel is a member of 1% for the Planet.
+
+## Services
+
+- Applied AI & Analytics: design, train, and deploy models that extract high-fidelity insights from noisy thermal and optical test data.
+- Toolchain Integration: connect lab instrumentation, mission simulators, and design toolkits into automated pipelines.
+- TPS Strategy: tools to analyze and validate thermal protection materials with traceable, data-backed decision support.
+
+## Projects
+
+- [arcjetCV](https://github.com/magnus-haw/arcjetCV): Open-source Arc jet Computer Vision software. Automatically tracks material recession, sting motion, and shock standoff distance in arc jet test video using CNNs, decision trees, and unsupervised clustering.
+- [BEAST](https://ntrs.nasa.gov/citations/20250010261): Big-data Efficient and Automated Science Transfer. Open-source, Django-based data infrastructure for the NASA Ames arc jet facilities that synchronizes video, time-series measurements, and metadata under FAIR data principles.
+- [TomoSAM](https://github.com/fedesemeraro/SlicerTomoSAM): Open-source 3D Slicer extension that applies Meta's Segment Anything Model to CT/MR tomography segmentation.
+- STARscan: Spatial Targeting and Alignment Rig for Scanning. Photogrammetry rig that produces full-body 3D scans of arc jet test articles in under two minutes with 0.5 mm accuracy.
+- DAO-TPM: Design, Analysis, and Optimization of Thermal Protection Materials. Python framework with a GUI linking mission design, aerothermal environments, and TPS microstructure modeling, using MEDLI in-flight data.
+- MultiTraces: 1D convolutional neural network that segments full-day arc jet test recordings to flag sample insertions and other events worth review.
+
+## Publications
+
+- [TomoSAM: A 3D Slicer Extension Using SAM for Tomography Segmentation](https://doi.org/10.1016/j.softx.2025.102218): SoftwareX, 2025.
+- [arcjetCV: An Open-Source Software to Analyze Material Ablation](https://doi.org/10.2514/1.A36132): Journal of Spacecraft and Rockets, 2025.
+- [ArcjetCV: A New ML Application for Time-Resolved Recession from Arc Jet Videos](https://doi.org/10.2514/6.2023-1912): AIAA SciTech Forum, 2023.
+- [1D-Convolutional Neural Network Architecture for Generalized Time-Segmentation Tasks](https://doi.org/10.2514/6.2023-1727): AIAA SciTech Forum, 2023.
+- [BEAST: Building Sustainable Data Infrastructure for NASA Thermal Protection Research](https://ntrs.nasa.gov/citations/20250010261): NASA NTRS, 2025.
+- [Magnetized, Multi-Modal Plasma Heating in ARCTRON](https://ntrs.nasa.gov/citations/20250009613): NASA NTRS, 2025.
+- [New Tools for Automating Arcjet Sample Recession Tracking and Analysis](https://ntrs.nasa.gov/citations/20240013872): NASA NTRS, 2024.
+- [ArcjetCV: Automating Arc Jet Analysis](https://ntrs.nasa.gov/citations/20230016068): NASA NTRS, 2023.
+- [Measurement of Material Recession and Shock Standoff in Plasma Windtunnel using Neural Nets](https://ntrs.nasa.gov/citations/20205009236): NASA NTRS, 2020.
+
+## Pages
+
+- [Home](https://flying-squirrel.space/): Projects, capabilities, publications, missions, FAQ, and contact.
+- [BEAST internship](https://flying-squirrel.space/beast-internship/): 10-week master's internship at NASA Ames Research Center working on BEAST.
+
+## Contact
+
+- Email: alex@flying-squirrel.space
+- Phone: +41 76 783 06 69 (Europe), +1 604 674 1353 (North America)
+- Address: 36 Rue du Bourg, 1946 Bourg-St-Pierre, Switzerland
+- [LinkedIn (Alexandre Quintart)](https://www.linkedin.com/in/alexandre-quintart-439a2211b)
+- [GitHub](https://github.com/alexandrequ)

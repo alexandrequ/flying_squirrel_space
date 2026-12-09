@@ -9,6 +9,7 @@
     <title>Flying Squirrel | Aerospace Software, Hypersonics, and TPS Tooling</title>
     <link rel="icon" type="image/x-icon" href="main/dist/assets/favicon.ico">
     <link rel="canonical" href="https://flying-squirrel.space/">
+    <link rel="alternate" type="text/markdown" title="LLM-readable summary" href="https://flying-squirrel.space/llms.txt">
     <link rel="alternate" hreflang="en" href="https://flying-squirrel.space/">
     <link rel="alternate" hreflang="x-default" href="https://flying-squirrel.space/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,67 +45,487 @@
     <link href="main/dist/css/custom.css" rel="stylesheet">
     <script type="application/ld+json">
         {
-            "@context": "https://schema.org",
-            "@type": "ProfessionalService",
-            "@id": "https://flying-squirrel.space/#organization",
-            "name": "Flying Squirrel",
-            "url": "https://flying-squirrel.space/",
-            "logo": "https://flying-squirrel.space/main/dist/FS_logo_2025.png",
-            "description": "Flying Squirrel blends aerospace engineering, software, and data science to deliver end-to-end hypersonic and thermal protection solutions.",
-            "email": "alex@flying-squirrel.space",
-            "telephone": "+41767830669",
-            "address": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "ProfessionalService",
+              "@id": "https://flying-squirrel.space/#organization",
+              "name": "Flying Squirrel",
+              "alternateName": "Flying Squirrel Space",
+              "url": "https://flying-squirrel.space/",
+              "logo": "https://flying-squirrel.space/main/dist/FS_logo_2025.png",
+              "image": "https://flying-squirrel.space/main/dist/FS_logo_2025.png",
+              "description": "Flying Squirrel is an aerospace engineering company focused on hypersonics and thermal protection systems. It builds software, data systems, computer vision tools, and lab automation for arc jet testing and thermal protection material research.",
+              "slogan": "Mission-ready software, data systems, and lab automation for hypersonic test campaigns and thermal protection programs.",
+              "email": "alex@flying-squirrel.space",
+              "telephone": "+41767830669",
+              "address": {
                 "@type": "PostalAddress",
                 "streetAddress": "36 Rue du Bourg",
                 "addressLocality": "Bourg-St-Pierre",
                 "postalCode": "1946",
                 "addressCountry": "CH"
-            },
-            "areaServed": "Global",
-            "sameAs": [
+              },
+              "areaServed": "Worldwide",
+              "knowsAbout": [
+                "Hypersonics",
+                "Thermal protection systems",
+                "Arc jet testing",
+                "Atmospheric entry",
+                "Ablation",
+                "Computer vision",
+                "Machine learning",
+                "Photogrammetry",
+                "Lab automation",
+                "FAIR data",
+                "Scientific software"
+              ],
+              "memberOf": {
+                "@type": "Organization",
+                "name": "1% for the Planet",
+                "url": "https://www.onepercentfortheplanet.org/"
+              },
+              "founder": {
+                "@id": "https://flying-squirrel.space/#founder"
+              },
+              "sameAs": [
                 "https://github.com/alexandrequ",
                 "https://www.linkedin.com/in/alexandre-quintart-439a2211b"
-            ],
-            "contactPoint": [
+              ],
+              "contactPoint": [
                 {
-                    "@type": "ContactPoint",
-                    "telephone": "+41767830669",
-                    "contactType": "sales",
-                    "areaServed": "Global",
-                    "availableLanguage": [
-                        "English",
-                        "French"
-                    ]
+                  "@type": "ContactPoint",
+                  "telephone": "+41767830669",
+                  "email": "alex@flying-squirrel.space",
+                  "contactType": "sales",
+                  "areaServed": "Worldwide",
+                  "availableLanguage": [
+                    "English",
+                    "French"
+                  ]
                 },
                 {
-                    "@type": "ContactPoint",
-                    "telephone": "+16046741353",
-                    "contactType": "customer service",
-                    "areaServed": "North America",
-                    "availableLanguage": [
-                        "English"
-                    ]
+                  "@type": "ContactPoint",
+                  "telephone": "+16046741353",
+                  "contactType": "customer service",
+                  "areaServed": [
+                    "US",
+                    "CA"
+                  ],
+                  "availableLanguage": [
+                    "English"
+                  ]
                 }
-            ],
-            "founder": {
-                "@type": "Person",
-                "name": "Alexandre Quintart",
-                "url": "https://www.linkedin.com/in/alexandre-quintart-439a2211b"
-            }
-        }
-    </script>
-    <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "WebSite",
-            "@id": "https://flying-squirrel.space/#website",
-            "url": "https://flying-squirrel.space/",
-            "name": "Flying Squirrel",
-            "description": "Aerospace software, data systems, and lab automation for hypersonic and thermal protection programs.",
-            "publisher": {
-                "@id": "https://flying-squirrel.space/#organization"
+              ],
+              "makesOffer": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Applied AI & Analytics",
+                    "description": "Design, training, and deployment of models that extract high-fidelity insights from noisy thermal and optical test data."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Toolchain Integration",
+                    "description": "Connecting lab instrumentation, mission simulators, and design toolkits into automated pipelines."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "TPS Strategy",
+                    "description": "Tools to analyze and validate thermal protection materials with traceable, data-backed decision support."
+                  }
+                }
+              ]
             },
-            "inLanguage": "en"
+            {
+              "@type": "Person",
+              "@id": "https://flying-squirrel.space/#founder",
+              "name": "Alexandre Quintart",
+              "jobTitle": "Founder",
+              "worksFor": {
+                "@id": "https://flying-squirrel.space/#organization"
+              },
+              "knowsAbout": [
+                "Hypersonics",
+                "Thermal protection systems",
+                "Arc jet testing",
+                "Atmospheric entry",
+                "Ablation",
+                "Computer vision",
+                "Machine learning",
+                "Photogrammetry",
+                "Lab automation",
+                "FAIR data",
+                "Scientific software"
+              ],
+              "sameAs": [
+                "https://www.linkedin.com/in/alexandre-quintart-439a2211b",
+                "https://github.com/alexandrequ"
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://flying-squirrel.space/#website",
+              "url": "https://flying-squirrel.space/",
+              "name": "Flying Squirrel",
+              "description": "Aerospace software, data systems, and lab automation for hypersonic and thermal protection programs.",
+              "publisher": {
+                "@id": "https://flying-squirrel.space/#organization"
+              },
+              "inLanguage": "en"
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://flying-squirrel.space/#webpage",
+              "url": "https://flying-squirrel.space/",
+              "name": "Flying Squirrel | Aerospace Software, Hypersonics, and TPS Tooling",
+              "isPartOf": {
+                "@id": "https://flying-squirrel.space/#website"
+              },
+              "about": {
+                "@id": "https://flying-squirrel.space/#organization"
+              },
+              "inLanguage": "en",
+              "dateModified": "2026-12-09"
+            },
+            {
+              "@type": "SoftwareApplication",
+              "@id": "https://flying-squirrel.space/#arcjetcv",
+              "name": "arcjetCV",
+              "alternateName": "Arc jet Computer Vision",
+              "applicationCategory": "ScientificApplication",
+              "operatingSystem": "Windows, macOS, Linux",
+              "description": "Open-source computer vision software that automates recession, sting motion, and shock standoff analysis from arc jet test video using CNNs, decision trees, and unsupervised clustering.",
+              "codeRepository": "https://github.com/magnus-haw/arcjetCV",
+              "url": "https://github.com/magnus-haw/arcjetCV",
+              "isAccessibleForFree": true,
+              "creator": {
+                "@id": "https://flying-squirrel.space/#organization"
+              },
+              "subjectOf": {
+                "@id": "https://doi.org/10.2514/1.A36132"
+              }
+            },
+            {
+              "@type": "SoftwareApplication",
+              "@id": "https://flying-squirrel.space/#tomosam",
+              "name": "TomoSAM",
+              "applicationCategory": "ScientificApplication",
+              "operatingSystem": "Windows, macOS, Linux",
+              "description": "Open-source 3D Slicer extension that applies Meta's Segment Anything Model to volumetric tomography (CT and MR) segmentation.",
+              "codeRepository": "https://github.com/fedesemeraro/SlicerTomoSAM",
+              "url": "https://github.com/fedesemeraro/SlicerTomoSAM",
+              "isAccessibleForFree": true,
+              "subjectOf": {
+                "@id": "https://doi.org/10.1016/j.softx.2025.102218"
+              }
+            },
+            {
+              "@type": "SoftwareApplication",
+              "@id": "https://flying-squirrel.space/#beast",
+              "name": "BEAST",
+              "alternateName": "Big-data Efficient and Automated Science Transfer",
+              "applicationCategory": "ScientificApplication",
+              "operatingSystem": "Web",
+              "description": "Open-source data infrastructure for the NASA Ames arc jet facilities, built on Django, that synchronizes video, time-series measurements, and metadata following FAIR data principles.",
+              "creator": {
+                "@id": "https://flying-squirrel.space/#organization"
+              },
+              "subjectOf": {
+                "@id": "https://ntrs.nasa.gov/citations/20250010261"
+              }
+            },
+            {
+              "@type": "ScholarlyArticle",
+              "@id": "https://doi.org/10.1016/j.softx.2025.102218",
+              "headline": "TomoSAM: A 3D Slicer Extension Using SAM for Tomography Segmentation",
+              "name": "TomoSAM: A 3D Slicer Extension Using SAM for Tomography Segmentation",
+              "datePublished": "2025",
+              "url": "https://doi.org/10.1016/j.softx.2025.102218",
+              "author": [
+                {
+                  "@type": "Person",
+                  "name": "Federico Semeraro"
+                },
+                {
+                  "@id": "https://flying-squirrel.space/#founder"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Sergio Fraile Izquierdo"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Joseph C. Ferguson"
+                }
+              ],
+              "publisher": {
+                "@type": "Organization",
+                "name": "SoftwareX"
+              }
+            },
+            {
+              "@type": "ScholarlyArticle",
+              "@id": "https://doi.org/10.2514/1.A36132",
+              "headline": "arcjetCV: An Open-Source Software to Analyze Material Ablation",
+              "name": "arcjetCV: An Open-Source Software to Analyze Material Ablation",
+              "datePublished": "2025",
+              "url": "https://doi.org/10.2514/1.A36132",
+              "author": [
+                {
+                  "@id": "https://flying-squirrel.space/#founder"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Magnus Haw"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Federico Semeraro"
+                }
+              ],
+              "publisher": {
+                "@type": "Organization",
+                "name": "Journal of Spacecraft and Rockets"
+              }
+            },
+            {
+              "@type": "ScholarlyArticle",
+              "@id": "https://doi.org/10.2514/6.2023-1912",
+              "headline": "ArcjetCV: A New ML Application for Time-Resolved Recession from Arc Jet Videos",
+              "name": "ArcjetCV: A New ML Application for Time-Resolved Recession from Arc Jet Videos",
+              "datePublished": "2023",
+              "url": "https://doi.org/10.2514/6.2023-1912",
+              "author": [
+                {
+                  "@id": "https://flying-squirrel.space/#founder"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Magnus A. Haw"
+                }
+              ],
+              "publisher": {
+                "@type": "Organization",
+                "name": "AIAA SCITECH Forum"
+              }
+            },
+            {
+              "@type": "ScholarlyArticle",
+              "@id": "https://doi.org/10.2514/6.2023-1727",
+              "headline": "1D-Convolutional Neural Network Architecture for Generalized Time-Segmentation Tasks",
+              "name": "1D-Convolutional Neural Network Architecture for Generalized Time-Segmentation Tasks",
+              "datePublished": "2023",
+              "url": "https://doi.org/10.2514/6.2023-1727",
+              "author": [
+                {
+                  "@type": "Person",
+                  "name": "Koushik Chennakesavan"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Magnus A. Haw"
+                },
+                {
+                  "@id": "https://flying-squirrel.space/#founder"
+                }
+              ],
+              "publisher": {
+                "@type": "Organization",
+                "name": "AIAA SCITECH Forum"
+              }
+            },
+            {
+              "@type": "ScholarlyArticle",
+              "@id": "https://ntrs.nasa.gov/citations/20230016068",
+              "headline": "ArcjetCV: Automating Arc Jet Analysis",
+              "name": "ArcjetCV: Automating Arc Jet Analysis",
+              "datePublished": "2023",
+              "url": "https://ntrs.nasa.gov/citations/20230016068",
+              "author": [
+                {
+                  "@id": "https://flying-squirrel.space/#founder"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Magnus Haw"
+                }
+              ],
+              "publisher": {
+                "@type": "Organization",
+                "name": "NASA Technical Reports Server"
+              }
+            },
+            {
+              "@type": "ScholarlyArticle",
+              "@id": "https://ntrs.nasa.gov/citations/20240013872",
+              "headline": "New Tools for Automating Arcjet Sample Recession Tracking and Analysis",
+              "name": "New Tools for Automating Arcjet Sample Recession Tracking and Analysis",
+              "datePublished": "2024",
+              "url": "https://ntrs.nasa.gov/citations/20240013872",
+              "author": [
+                {
+                  "@id": "https://flying-squirrel.space/#founder"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Magnus Haw"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Sebastian Colom"
+                }
+              ],
+              "publisher": {
+                "@type": "Organization",
+                "name": "NASA Technical Reports Server"
+              }
+            },
+            {
+              "@type": "ScholarlyArticle",
+              "@id": "https://ntrs.nasa.gov/citations/20250010261",
+              "headline": "BEAST Building Sustainable Data Infrastructure for NASA Thermal Protection Research",
+              "name": "BEAST Building Sustainable Data Infrastructure for NASA Thermal Protection Research",
+              "datePublished": "2025",
+              "url": "https://ntrs.nasa.gov/citations/20250010261",
+              "author": [
+                {
+                  "@id": "https://flying-squirrel.space/#founder"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Magnus Haw"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Sebastian Colom"
+                }
+              ],
+              "publisher": {
+                "@type": "Organization",
+                "name": "NASA Technical Reports Server"
+              }
+            },
+            {
+              "@type": "ScholarlyArticle",
+              "@id": "https://ntrs.nasa.gov/citations/20250009613",
+              "headline": "Magnetized, Multi-Modal Plasma Heating in ARCTRON: A Laboratory for Reentry Plasma Science",
+              "name": "Magnetized, Multi-Modal Plasma Heating in ARCTRON: A Laboratory for Reentry Plasma Science",
+              "datePublished": "2025",
+              "url": "https://ntrs.nasa.gov/citations/20250009613",
+              "author": [
+                {
+                  "@type": "Person",
+                  "name": "Arnaud Borner"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Magnus A. Haw"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Sebastian V. Colom"
+                },
+                {
+                  "@id": "https://flying-squirrel.space/#founder"
+                }
+              ],
+              "publisher": {
+                "@type": "Organization",
+                "name": "NASA Technical Reports Server"
+              }
+            },
+            {
+              "@type": "ScholarlyArticle",
+              "@id": "https://ntrs.nasa.gov/citations/20205009236",
+              "headline": "Measurement of Material Recession and Shock Standoff in Plasma Windtunnel using Neural Nets",
+              "name": "Measurement of Material Recession and Shock Standoff in Plasma Windtunnel using Neural Nets",
+              "datePublished": "2020",
+              "url": "https://ntrs.nasa.gov/citations/20205009236",
+              "author": [
+                {
+                  "@id": "https://flying-squirrel.space/#founder"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Magnus A. Haw"
+                }
+              ],
+              "publisher": {
+                "@type": "Organization",
+                "name": "NASA Technical Reports Server"
+              }
+            },
+            {
+              "@type": "FAQPage",
+              "@id": "https://flying-squirrel.space/#faq",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "What does Flying Squirrel do?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Flying Squirrel is an aerospace engineering company focused on hypersonics and thermal protection systems (TPS). It builds software, data systems, computer vision and machine learning tools, and lab automation for hypersonic ground testing, especially arc jet facilities, and for thermal protection material research."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What is arcjetCV?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "arcjetCV (Arc jet Computer Vision) is open-source software that automatically analyzes high-speed video from arc jet tests. It tracks material recession, sting motion, and shock standoff distance using convolutional neural networks, decision trees, and unsupervised clustering. It is described in the Journal of Spacecraft and Rockets (2025) and is available on GitHub at github.com/magnus-haw/arcjetCV."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What is BEAST?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "BEAST (Big-data Efficient and Automated Science Transfer) is an open-source data infrastructure built for the NASA Ames arc jet facilities. Built on Django and the Python data science stack, it synchronizes video, time-series measurements, and metadata, and applies the FAIR data principles to arc jet datasets."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Which organizations and missions have used Flying Squirrel's tools?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Flying Squirrel has worked with NASA Ames Research Center, Analytical Mechanics Associates, the von Karman Institute for Fluid Dynamics, and SpaceX. Its tools have supported thermal protection analysis for Mars Sample Return, Artemis, Dragonfly, and ESA's Draco destructive re-entry demonstrator."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Who founded Flying Squirrel and where is it based?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Flying Squirrel was founded by aerospace engineer Alexandre Quintart. The company is based in Bourg-St-Pierre, Switzerland, serves clients globally, and has contact lines for Europe and North America."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What other tools has Flying Squirrel developed?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Besides arcjetCV and BEAST, Flying Squirrel has developed STARscan, a photogrammetry rig that scans arc jet test articles in under two minutes with 0.5 mm accuracy; TomoSAM, an open-source 3D Slicer extension that uses Segment Anything for tomography segmentation; DAO-TPM, a Python framework for design, analysis, and optimization of thermal protection materials; and MultiTraces, a 1D CNN that finds relevant events in long test recordings."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How can I contact Flying Squirrel?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Email alex@flying-squirrel.space, or call +41 76 783 06 69 (Europe) or +1 604 674 1353 (North America)."
+                  }
+                }
+              ]
+            }
+          ]
         }
     </script>
 </head>
@@ -572,6 +993,59 @@
                         <span class="client-logo__label">Draco</span>
                         <span class="client-logo__meta">ESA destructive re-entry demonstrator</span>
                     </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="page-section" id="faq">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="page-section-heading text-uppercase text-secondary mb-3">FAQ</h2>
+                <p class="section-lead">Quick answers about Flying Squirrel, our tools, and the programs we support.</p>
+            </div>
+            <div class="row g-4 mt-4">
+                <div class="col-md-6">
+                    <div class="feature-card h-100">
+                        <h3 class="h5">What does Flying Squirrel do?</h3>
+                        <p class="mb-0">Flying Squirrel is an aerospace engineering company focused on hypersonics and thermal protection systems (TPS). It builds software, data systems, computer vision and machine learning tools, and lab automation for hypersonic ground testing, especially arc jet facilities, and for thermal protection material research.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="feature-card h-100">
+                        <h3 class="h5">What is arcjetCV?</h3>
+                        <p class="mb-0">arcjetCV (Arc jet Computer Vision) is open-source software that automatically analyzes high-speed video from arc jet tests. It tracks material recession, sting motion, and shock standoff distance using convolutional neural networks, decision trees, and unsupervised clustering. It is described in the Journal of Spacecraft and Rockets (2025) and is available on GitHub at github.com/magnus-haw/arcjetCV.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="feature-card h-100">
+                        <h3 class="h5">What is BEAST?</h3>
+                        <p class="mb-0">BEAST (Big-data Efficient and Automated Science Transfer) is an open-source data infrastructure built for the NASA Ames arc jet facilities. Built on Django and the Python data science stack, it synchronizes video, time-series measurements, and metadata, and applies the FAIR data principles to arc jet datasets.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="feature-card h-100">
+                        <h3 class="h5">Which organizations and missions have used Flying Squirrel&#x27;s tools?</h3>
+                        <p class="mb-0">Flying Squirrel has worked with NASA Ames Research Center, Analytical Mechanics Associates, the von Karman Institute for Fluid Dynamics, and SpaceX. Its tools have supported thermal protection analysis for Mars Sample Return, Artemis, Dragonfly, and ESA&#x27;s Draco destructive re-entry demonstrator.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="feature-card h-100">
+                        <h3 class="h5">Who founded Flying Squirrel and where is it based?</h3>
+                        <p class="mb-0">Flying Squirrel was founded by aerospace engineer Alexandre Quintart. The company is based in Bourg-St-Pierre, Switzerland, serves clients globally, and has contact lines for Europe and North America.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="feature-card h-100">
+                        <h3 class="h5">What other tools has Flying Squirrel developed?</h3>
+                        <p class="mb-0">Besides arcjetCV and BEAST, Flying Squirrel has developed STARscan, a photogrammetry rig that scans arc jet test articles in under two minutes with 0.5 mm accuracy; TomoSAM, an open-source 3D Slicer extension that uses Segment Anything for tomography segmentation; DAO-TPM, a Python framework for design, analysis, and optimization of thermal protection materials; and MultiTraces, a 1D CNN that finds relevant events in long test recordings.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="feature-card h-100">
+                        <h3 class="h5">How can I contact Flying Squirrel?</h3>
+                        <p class="mb-0">Email alex@flying-squirrel.space, or call +41 76 783 06 69 (Europe) or +1 604 674 1353 (North America).</p>
+                    </div>
                 </div>
             </div>
         </div>

@@ -1,4 +1,28 @@
+# Flying Squirrel — https://flying-squirrel.space
+# Search engines and AI assistants are welcome to crawl, cite, and summarize this site.
+
 User-agent: *
 Allow: /
+Disallow: /beast-feedback/
+Disallow: /vcard/
+
+# AI search, answer engines, and assistants (explicitly allowed)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+User-agent: CCBot
+Allow: /
+Disallow: /beast-feedback/
+Disallow: /vcard/
 
 Sitemap: https://flying-squirrel.space/sitemap.xml
